@@ -7,6 +7,6 @@
 - [NEXORA](https://github.com/NKOT007/nexora) : tâches, calendrier et rappels ([voir](https://nexora-five-peach.vercel.app))
 - [Ma Poche](https://github.com/NKOT007/ma-poche) : application tout-en-un ([voir](https://ma-poche-psi.vercel.app))
 
-Projets réalisés avec l’aide d’une IA. Je continue d’apprendre.
+Je continue d’apprendre.
 
 [Mon portfolio](https://portfolio-emma-nkot.vercel.app)
